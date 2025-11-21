@@ -1,0 +1,20 @@
+{
+  "name": "benplum/gravity-forms-lead-source-tracker",
+  "description": "Creates Gravity Form fields that store campaign information so it can be sent to 3rd party tools",
+  "authors": [
+    {
+      "name": "Ben Plum",
+      "email": "mr@benplum.com"
+    }
+  ],
+  "homepage": "https://www.gravityaddons.com",
+  "license": "GPL-3.0",
+  "type": "wordpress-plugin",
+  "require": {
+    "php": ">=5.6",
+    "whichbrowser/server": "v2.0.12"
+  },
+  "config": {
+    "vendor-dir": "lib"
+  }
+}
